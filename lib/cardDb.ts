@@ -15337,6 +15337,87 @@ export const cards: Record<string, Card> =
       "ExCondList": [],
       "ExActList": [],
       "tagList": []
+    },
+    "10600641": {
+      "id": 10600641,
+      "idCN": "00原版/05五星/梅贝尔/A",
+      "name": "card.10600641.name",
+      "color": "Purple",
+      "cost_SN": 0,
+      "cardType": "Normal",
+      "ExCondList": [],
+      "ExActList": [],
+      "tagList": []
+    },
+    "10600645": {
+      "id": 10600645,
+      "idCN": "00原版/05五星/梅贝尔/A-1",
+      "name": "card.10600645.name",
+      "color": "Purple",
+      "cost_SN": 30000,
+      "cardType": "Derive",
+      "ExCondList": [],
+      "ExActList": [],
+      "tagList": []
+    },
+    "10600646": {
+      "id": 10600646,
+      "idCN": "00原版/05五星/梅贝尔/A-2",
+      "name": "card.10600646.name",
+      "color": "Purple",
+      "cost_SN": 30000,
+      "cardType": "Derive",
+      "ExCondList": [],
+      "ExActList": [],
+      "tagList": []
+    },
+    "10600647": {
+      "id": 10600647,
+      "idCN": "00原版/05五星/梅贝尔/A-3",
+      "name": "card.10600647.name",
+      "color": "Purple",
+      "cost_SN": 30000,
+      "cardType": "Derive",
+      "ExCondList": [],
+      "ExActList": [],
+      "tagList": []
+    },
+    "10600648": {
+      "id": 10600648,
+      "idCN": "00原版/05五星/梅贝尔/B",
+      "name": "card.10600648.name",
+      "color": "Yellow",
+      "cost_SN": 30000,
+      "cardType": "Normal",
+      "ExCondList": [
+        {
+          "condId": 96200031,
+          "des": 80608005,
+          "interValNum": 12,
+          "isNumCond": true,
+          "minNum": 0,
+          "numDuration": 1,
+          "typeEnum": "number"
+        }
+      ],
+      "ExActList": [
+        { "actId": 96300009, "des": 80610277 },
+        { "actId": 96300010, "des": 80610278 },
+        { "actId": 96300011, "des": 80611607, "minNum": 1, "interValNum": 5, "isNumCond": true, "typeEnum": "number" },
+        { "actId": 96300007, "des": 80608012 }
+      ],
+      "tagList": []
+    },
+    "10600649": {
+      "id": 10600649,
+      "idCN": "00原版/05五星/梅贝尔/S",
+      "name": "card.10600649.name",
+      "color": "Purple",
+      "cost_SN": 60000,
+      "cardType": "Special",
+      "ExCondList": [],
+      "ExActList": [],
+      "tagList": []
     }
   } as const;
 

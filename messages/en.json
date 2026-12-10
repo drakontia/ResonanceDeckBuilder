@@ -707,6 +707,11 @@
       "name": "Alice",
       "identity": "???",
       "ability": "Unknown"
+    },
+    "10001593": {
+      "name": "Mabel",
+      "identity": "Passenger",
+      "ability": "Unknown"
     }
   },
   "break": {
@@ -3400,7 +3405,13 @@
     "12101565": {
       "name": "Creeping Shadow",
       "desc": "Each stack of [Stalker's Terror] increases damage taken by the target by 6%. When an enemy reaches 13 stacks of [Stalker's Terror], Alice enters [Prowl] and automatically uses the [Mask] added to the hand by [Endless Miniature Garden]."
-    }
+    },
+    "12101566": { "name": "Door and Key", "desc": "Basic awakening" },
+    "12101567": { "name": "Flannis Wine", "desc": "Gains 0.5 Cost whenever Mabel's familiar activates a skill." },
+    "12101568": { "name": "Fighting Spirit", "desc": "ATK +150, DEF +150, HP +15%" },
+    "12101569": { "name": "Void Smile", "desc": "Enhances the familiar skills and increases their attribute damage." },
+    "12101570": { "name": "Mystery of the Night Sky", "desc": "Restores 30% HP every 3 seconds and may trigger familiar skills again." },
+    "12101571": { "name": "Mystery of the Night Sky+", "desc": "Enhanced awakening effect." }
   },
   "talent": {
     "12800002": {
@@ -5338,7 +5349,12 @@
     "12824055": {
       "name": "Creeping Stalker",
       "desc": "Whenever a [Mask] is used, applies 1 stack of [Stalker's Terror] to the target, up to 13 stacks. Each stack of [Stalker's Terror] on the field increases Dark damage dealt by Alice and the [Lure] target by 6%."
-    }
+    },
+    "12824056": { "name": "Soul of the Outer One", "desc": "Adds [Ashen Rebirth] to the hand at battle start and boosts allied ATK/DEF." },
+    "12824057": { "name": "One and All", "desc": "Enhances allies according to the active familiars." },
+    "12824058": { "name": "Vitality", "desc": "HP +35%" },
+    "12824059": { "name": "Master Key", "desc": "Draw a card whenever [Play] enters or leaves the hand." },
+    "12824060": { "name": "Master of Chess", "desc": "Increases the familiars' skill damage based on cards in the deck, hand, and discard pile." }
   },
   "home_skill": {
     "83900001": {
@@ -6532,7 +6548,10 @@
     "83900328": {
       "name": "The First Tea Party+",
       "desc": "Purchase limit for luxury trade goods +%s%%."
-    }
+    },
+    "83900329": { "name": "Master Key", "desc": "Purchase limit for all trade goods +%s%%." },
+    "83900330": { "name": "Maze Grace", "desc": "Train cargo capacity +%s." },
+    "83900331": { "name": "Master Key+", "desc": "Purchase limit for all trade goods +%s%%." }
   },
   "skill": {
     "12300001": {
@@ -12556,6 +12575,13 @@
       "detailDescription": "Deals damage to all enemies a number of times equal to the number of cards in the hand. Adds 1 [Mask] to the hand, prioritizing the discard pile. The next time that [Mask] is used, all its effects activate 1 additional time.\nDamage: 6900% Dark damage per hit.",
       "leaderCardConditionDesc": "Cooldown: 36 seconds. Each time an ally spends 1 Cost, reduces the cooldown by 2 seconds."
     },
+    "12305263": { "name": "Ashen Rebirth", "description": "Choose one of three divine familiars and add it to the hand.", "detailDescription": "Choose [God of Slumber], [Lake Dweller], or [Madness-Bearing Black Goat], add it to the hand, and return the other two to the deck. After use, this card becomes [Playing]." },
+    "12305278": { "name": "God of Slumber", "description": "Summons the familiar [God of Slumber].", "detailDescription": "The familiar assists Mabel's Mind attacks and can reduce enemy SP. Mabel triggers [Dream-Fallen End] with Skill or Mind cards." },
+    "12305279": { "name": "Lake Dweller", "description": "Summons the familiar [Lake Dweller].", "detailDescription": "The familiar reflects damage with [Blood Needle] and triggers [Lake Dweller's Revelation] with Mabel's or Netherlight cards." },
+    "12305280": { "name": "Madness-Bearing Black Goat", "description": "Summons the familiar [Black Goat].", "detailDescription": "The familiar assists Dark attacks and grants [Odd Pregnancy]. At 10 stacks, triggers [Abnormal Embryo Burst]." },
+    "12305281": { "name": "Play", "description": "Mabel idly plays with the pieces.", "detailDescription": "Cannot be counted against the hand limit, erased, or transformed. While in the hand, Mabel does not perform normal attacks." },
+    "12305282": { "name": "Maze Hospitality", "description": "Draw a card and randomly activate Rook, Knight, or Pawn.", "detailDescription": "Draw 1 card and randomly activate Rook, Knight, or Pawn. Rook deals 12000% Dark damage; Pawn restores HP equal to 600% of Mabel's ATK." },
+    "12305284": { "name": "Proclamation of the Void", "description": "Leader skill.", "detailDescription": "Cooldown: 35 seconds. Gaining a skill card or a familiar activating a skill reduces the cooldown by 3 seconds.", "leaderCardConditionDesc": "Cooldown: 35 seconds. Gaining a skill card or a familiar activating a skill reduces the cooldown by 3 seconds." },
     "section": {
       "title": "Skill"
     },
@@ -14322,7 +14348,13 @@
     },
     "10600638": {
       "name": "Endless Miniature Garden"
-    }
+    },
+    "10600641": { "name": "Ashen Rebirth" },
+    "10600645": { "name": "God of Slumber" },
+    "10600646": { "name": "Lake Dweller" },
+    "10600647": { "name": "Madness-Bearing Black Goat" },
+    "10600648": { "name": "Maze Hospitality" },
+    "10600649": { "name": "Proclamation of the Void" }
   },
   "equip": {
     "11800001": {

@@ -1758,7 +1758,25 @@ export const images: Record<string, string> = {
   "break_12101562": "https://resonance.wikiru.jp/attach2/E382A2E383AAE382B9_6177616B656E696E67322E706E67.png",
   "break_12101563": "https://patchwiki.biligame.com/images/resonance/7/7c/j9w7ln8sfzgwhp8hdcxlh7oan2bpkzx.png",
   "break_12101564": "https://resonance.wikiru.jp/attach2/E382A2E383AAE382B9_6177616B656E696E67342E706E67.png",
-  "break_12101565": "https://resonance.wikiru.jp/attach2/E382A2E383AAE382B9_6177616B656E696E67352E706E67.png"
+  "break_12101565": "https://resonance.wikiru.jp/attach2/E382A2E383AAE382B9_6177616B656E696E67352E706E67.png",
+  "char_10001593": "https://resonance.wikiru.jp/attach2/E383A1E382A4E38399E383AB_E383A1E382A4E38399E383AB5F48616C662E706E67.png",
+  "skill_12305263": "https://resonance.wikiru.jp/attach2/E383A1E382A4E38399E383AB_736B696C6C312E706E67.png",
+  "skill_12305278": "https://resonance.wikiru.jp/attach2/E383A1E382A4E38399E383AB_6861736569315F312E706E67.png",
+  "skill_12305279": "https://resonance.wikiru.jp/attach2/E383A1E382A4E38399E383AB_6861736569315F322E706E67.png",
+  "skill_12305280": "https://resonance.wikiru.jp/attach2/E383A1E382A4E38399E383AB_6861736569315F332E706E67.png",
+  "skill_12305281": "https://resonance.wikiru.jp/attach2/E383A1E382A4E38399E383AB_6861736569315F342E706E67.png",
+  "skill_12305282": "https://resonance.wikiru.jp/attach2/E383A1E382A4E38399E383AB_736B696C6C322E706E67.png",
+  "skill_12305284": "https://resonance.wikiru.jp/attach2/E383A1E382A4E38399E383AB_736B696C6C332E706E67.png",
+  "talent_12824056": "https://resonance.wikiru.jp/attach2/E383A1E382A4E38399E383AB_7265736F6E616E6365312E706E67.png",
+  "talent_12824057": "https://resonance.wikiru.jp/attach2/E383A1E382A4E38399E383AB_7265736F6E616E6365322E706E67.png",
+  "talent_12824058": "https://patchwiki.biligame.com/images/resonance/d/d3/itnqmwk06c66ag0s199svn6uayzs5py.png",
+  "talent_12824059": "https://resonance.wikiru.jp/attach2/E383A1E382A4E38399E383AB_7265736F6E616E6365342E706E67.png",
+  "talent_12824060": "https://resonance.wikiru.jp/attach2/E383A1E382A4E38399E383AB_7265736F6E616E6365352E706E67.png",
+  "break_12101567": "https://resonance.wikiru.jp/attach2/E383A1E382A4E38399E383AB_6177616B656E696E67312E706E67.png",
+  "break_12101568": "https://resonance.wikiru.jp/attach2/E383A1E382A4E38399E383AB_6177616B656E696E67322E706E67.png",
+  "break_12101569": "https://patchwiki.biligame.com/images/resonance/7/7c/j9w7ln8sfzgwhp8hdcxlh7oan2bpkzx.png",
+  "break_12101570": "https://resonance.wikiru.jp/attach2/E383A1E382A4E38399E383AB_6177616B656E696E67342E706E67.png",
+  "break_12101571": "https://resonance.wikiru.jp/attach2/E383A1E382A4E38399E383AB_6177616B656E696E67352E706E67.png"
 } as const
 
 export default images

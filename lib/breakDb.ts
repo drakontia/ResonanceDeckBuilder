@@ -8667,6 +8667,58 @@ export const breakthroughs: Record<string, Breakthrough> = {
     "name": "break.12101565.name",
     "desc": "break.12101565.desc",
     "attributeList": []
+  },
+  "12101566": {
+    "id": 12101566,
+    "name": "break.12101566.name",
+    "desc": "break.12101566.desc",
+    "attributeList": []
+  },
+  "12101567": {
+    "id": 12101567,
+    "name": "break.12101567.name",
+    "desc": "break.12101567.desc",
+    "attributeList": []
+  },
+  "12101568": {
+    "id": 12101568,
+    "name": "break.12101568.name",
+    "desc": "break.12101568.desc",
+    "attributeList": []
+  },
+  "12101569": {
+    "id": 12101569,
+    "name": "break.12101569.name",
+    "desc": "break.12101569.desc",
+    "attributeList": [
+      {
+        "attributeType": "Atk",
+        "numType": "Number",
+        "num_SN": 150000000
+      },
+      {
+        "attributeType": "Def",
+        "numType": "Number",
+        "num_SN": 150000000
+      },
+      {
+        "attributeType": "Hp",
+        "numType": "Percent",
+        "num_SN": 150000
+      }
+    ]
+  },
+  "12101570": {
+    "id": 12101570,
+    "name": "break.12101570.name",
+    "desc": "break.12101570.desc",
+    "attributeList": []
+  },
+  "12101571": {
+    "id": 12101571,
+    "name": "break.12101571.name",
+    "desc": "break.12101571.desc",
+    "attributeList": []
   }
 } as const
 

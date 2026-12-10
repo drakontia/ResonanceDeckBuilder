@@ -102849,6 +102849,90 @@ export const skills: Record<string, Skill> = {
     "desParamList": [],
     "skillParamList": []
   },
+  "12305263": {
+    "id": 12305263,
+    "name": "skill.12305263.name",
+    "mod": "主动技能",
+    "description": "skill.12305263.description",
+    "detailDescription": "skill.12305263.detailDescription",
+    "ExSkillList": [],
+    "cardID": 10600641,
+    "leaderCardConditionDesc": "skill.leaderCardConditionDesc",
+    "desParamList": [],
+    "skillParamList": []
+  },
+  "12305278": {
+    "id": 12305278,
+    "name": "skill.12305278.name",
+    "mod": "主动技能",
+    "description": "skill.12305278.description",
+    "detailDescription": "skill.12305278.detailDescription",
+    "ExSkillList": [],
+    "cardID": 10600645,
+    "leaderCardConditionDesc": "skill.leaderCardConditionDesc",
+    "desParamList": [],
+    "skillParamList": []
+  },
+  "12305279": {
+    "id": 12305279,
+    "name": "skill.12305279.name",
+    "mod": "主动技能",
+    "description": "skill.12305279.description",
+    "detailDescription": "skill.12305279.detailDescription",
+    "ExSkillList": [],
+    "cardID": 10600646,
+    "leaderCardConditionDesc": "skill.leaderCardConditionDesc",
+    "desParamList": [],
+    "skillParamList": []
+  },
+  "12305280": {
+    "id": 12305280,
+    "name": "skill.12305280.name",
+    "mod": "主动技能",
+    "description": "skill.12305280.description",
+    "detailDescription": "skill.12305280.detailDescription",
+    "ExSkillList": [],
+    "cardID": 10600647,
+    "leaderCardConditionDesc": "skill.leaderCardConditionDesc",
+    "desParamList": [],
+    "skillParamList": []
+  },
+  "12305281": {
+    "id": 12305281,
+    "name": "skill.12305281.name",
+    "mod": "主动技能",
+    "description": "skill.12305281.description",
+    "detailDescription": "skill.12305281.detailDescription",
+    "ExSkillList": [],
+    "cardID": null,
+    "leaderCardConditionDesc": "skill.leaderCardConditionDesc",
+    "desParamList": [],
+    "skillParamList": []
+  },
+  "12305282": {
+    "id": 12305282,
+    "name": "skill.12305282.name",
+    "mod": "主动技能",
+    "description": "skill.12305282.description",
+    "detailDescription": "skill.12305282.detailDescription",
+    "ExSkillList": [],
+    "cardID": 10600648,
+    "leaderCardConditionDesc": "skill.leaderCardConditionDesc",
+    "desParamList": [],
+    "skillParamList": []
+  },
+  "12305284": {
+    "id": 12305284,
+    "name": "skill.12305284.name",
+    "mod": "主动技能",
+    "description": "skill.12305284.description",
+    "detailDescription": "skill.12305284.detailDescription",
+    "ExSkillList": [],
+    "cardID": 10600649,
+    "leaderCardConditionDesc": "skill.12305284.leaderCardConditionDesc",
+    "desParamList": [],
+    "skillParamList": []
+  },
 } as const
 
 export default skills
