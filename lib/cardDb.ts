@@ -15400,12 +15400,7 @@ export const cards: Record<string, Card> =
           "typeEnum": "number"
         }
       ],
-      "ExActList": [
-        { "actId": 96300009, "des": 80610277 },
-        { "actId": 96300010, "des": 80610278 },
-        { "actId": 96300011, "des": 80611607, "minNum": 1, "interValNum": 5, "isNumCond": true, "typeEnum": "number" },
-        { "actId": 96300007, "des": 80608012 }
-      ],
+      "ExActList": [],
       "tagList": []
     },
     "10600649": {
