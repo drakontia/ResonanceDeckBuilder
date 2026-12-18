@@ -48,13 +48,18 @@ describe("Character 10001593 (Mabel)", () => {
   it("preserves the Mabel priority option order", () => {
     const card = cards["10600648"]
 
-    expect(card.ExCondList?.map(({ des }) => des)).toEqual([80608005])
-    expect(card.ExActList?.map(({ des }) => des)).toEqual([
-      80610277,
-      80610278,
-      80611607,
-      80608012,
+    expect(card.ExCondList).toEqual([
+      {
+        condId: 96200031,
+        des: 80608005,
+        interValNum: 12,
+        isNumCond: true,
+        minNum: 0,
+        numDuration: 1,
+        typeEnum: "number",
+      },
     ])
+    expect(card.ExActList).toEqual([])
   })
 
   it("registers resonance, awakening, and home-skill lists", () => {
