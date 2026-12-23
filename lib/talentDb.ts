@@ -5602,6 +5602,41 @@ export const talents: Record<string, Talent> = {
     "desc": "talent.12824060.desc",
     "awakeLv": 5,
     "skillParamOffsetList": []
+  },
+  "12824061": {
+    "id": 12824061,
+    "name": "talent.12824061.name",
+    "desc": "talent.12824061.desc",
+    "awakeLv": 1,
+    "skillParamOffsetList": []
+  },
+  "12824062": {
+    "id": 12824062,
+    "name": "talent.12824062.name",
+    "desc": "talent.12824062.desc",
+    "awakeLv": 2,
+    "skillParamOffsetList": []
+  },
+  "12824063": {
+    "id": 12824063,
+    "name": "talent.12824063.name",
+    "desc": "talent.12824063.desc",
+    "awakeLv": 3,
+    "skillParamOffsetList": []
+  },
+  "12824064": {
+    "id": 12824064,
+    "name": "talent.12824064.name",
+    "desc": "talent.12824064.desc",
+    "awakeLv": 4,
+    "skillParamOffsetList": []
+  },
+  "12824065": {
+    "id": 12824065,
+    "name": "talent.12824065.name",
+    "desc": "talent.12824065.desc",
+    "awakeLv": 5,
+    "skillParamOffsetList": []
   }
 } as const
 

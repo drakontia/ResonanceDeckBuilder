@@ -712,6 +712,11 @@
       "name": "Mabel",
       "identity": "Passenger",
       "ability": "Unknown"
+    },
+    "10001610": {
+      "name": "Grimm",
+      "identity": "???",
+      "ability": "???"
     }
   },
   "break": {
@@ -3411,7 +3416,13 @@
     "12101568": { "name": "Fighting Spirit", "desc": "ATK +150, DEF +150, HP +15%" },
     "12101569": { "name": "Void Smile", "desc": "Enhances the familiar skills and increases their attribute damage." },
     "12101570": { "name": "Mystery of the Night Sky", "desc": "Restores 30% HP every 3 seconds and may trigger familiar skills again." },
-    "12101571": { "name": "Mystery of the Night Sky+", "desc": "Enhanced awakening effect." }
+    "12101571": { "name": "Mystery of the Night Sky+", "desc": "Enhanced awakening effect." },
+    "12101572": { "name": "Black Soul", "desc": "Basic awakening." },
+    "12101573": { "name": "Black Soul", "desc": "Gain 2–5% ATK whenever SEN changes, up to 99%." },
+    "12101574": { "name": "Soul Wayfarer", "desc": "Gain Netherlight damage and trigger soul arrows." },
+    "12101575": { "name": "Fighting Spirit", "desc": "ATK +150, DEF +150, HP +15%" },
+    "12101576": { "name": "All Curse", "desc": "Reduces enemy final damage and strengthens Soul Arrows." },
+    "12101577": { "name": "Meteor Swarm", "desc": "Triggers effects based on Grimm's SEN state." }
   },
   "talent": {
     "12800002": {
@@ -5354,7 +5365,12 @@
     "12824057": { "name": "One and All", "desc": "Enhances allies according to the active familiars." },
     "12824058": { "name": "Vitality", "desc": "HP +35%" },
     "12824059": { "name": "Master Key", "desc": "Draw a card whenever [Play] enters or leaves the hand." },
-    "12824060": { "name": "Master of Chess", "desc": "Increases the familiars' skill damage based on cards in the deck, hand, and discard pile." }
+    "12824060": { "name": "Master of Chess", "desc": "Increases the familiars' skill damage based on cards in the deck, hand, and discard pile." },
+    "12824061": { "name": "Gear of Madness", "desc": "Grimm holds 100 SEN, which changes from 0 to 100 based on actions." },
+    "12824062": { "name": "Requiem", "desc": "Becomes invincible near death, draws cards, and restores HP and SEN." },
+    "12824063": { "name": "Vitality", "desc": "HP +35%" },
+    "12824064": { "name": "Gun Break", "desc": "Gun Break activates after damage is nullified or Red Riding Hood triggers Side-by-Side." },
+    "12824065": { "name": "Despair Soul", "desc": "In MAD or INSANE state, skill cards trigger additional Netherlight damage." }
   },
   "home_skill": {
     "83900001": {
@@ -6551,7 +6567,10 @@
     },
     "83900329": { "name": "Master Key", "desc": "Purchase limit for all trade goods +%s%%." },
     "83900330": { "name": "Maze Grace", "desc": "Train cargo capacity +%s." },
-    "83900331": { "name": "Master Key+", "desc": "Purchase limit for all trade goods +%s%%." }
+    "83900331": { "name": "Master Key+", "desc": "Purchase limit for all trade goods +%s%%." },
+    "83900332": { "name": "Abyss Walker", "desc": "Dispatch Iron Alliance coin income +%s%%." },
+    "83900333": { "name": "Weapon Trading", "desc": "Purchase limit for military trade goods +%s." },
+    "83900334": { "name": "Abyss Walker+", "desc": "Dispatch Iron Alliance coin income +%s%%." }
   },
   "skill": {
     "12300001": {
@@ -12582,6 +12601,12 @@
     "12305281": { "name": "Play", "description": "Mabel idly plays with the pieces.", "detailDescription": "Cannot be counted against the hand limit, erased, or transformed. While in the hand, Mabel does not perform normal attacks." },
     "12305282": { "name": "Maze Hospitality", "description": "Draw a card and randomly activate Rook, Knight, or Pawn.", "detailDescription": "Draw 1 card and randomly activate Rook, Knight, or Pawn. Rook deals 12000% Dark damage; Pawn restores HP equal to 600% of Mabel's ATK." },
     "12305284": { "name": "Proclamation of the Void", "description": "Leader skill.", "detailDescription": "Cooldown: 35 seconds. Gaining a skill card or a familiar activating a skill reduces the cooldown by 3 seconds.", "leaderCardConditionDesc": "Cooldown: 35 seconds. Gaining a skill card or a familiar activating a skill reduces the cooldown by 3 seconds." },
+    "12305347": { "name": "Ultimate Triple Slash", "description": "Consecutive casts change effects and deal Dark damage.", "detailDescription": "Deal Dark damage in three forms and gain Soul Devourer stacks." },
+    "12305348": { "name": "Weapon Change", "description": "Switch between Vopalian Sword and Deep-Sea Knight Anchor.", "detailDescription": "The starting weapon is Vopalian Sword. Switching adds the corresponding card to the hand.", "leaderCardConditionDesc": "Play directly" },
+    "12305349": { "name": "Anchor Smash", "description": "Smash the anchor for 5900% Dark damage and status effects.", "detailDescription": "Deals 5900% Dark damage and triggers Stun, Severe Injury, or Shatter." },
+    "12305350": { "name": "Gun Break", "description": "Fire the shotgun for five Dark damage hits and gain Cost.", "detailDescription": "Deals 1300% Dark damage per hit and triggers Collapse and Shield Break." },
+    "12305351": { "name": "Reinforcer", "description": "For 12 seconds, add 10% additional elemental damage to skill damage.", "detailDescription": "Expires after use. Additional damage is 10% of the relevant hit." },
+    "12305352": { "name": "Black Slash", "description": "Leader skill.", "detailDescription": "Deal four 7100% Dark hits and gain Soul Devourer.", "leaderCardConditionDesc": "Cooldown: 30 seconds. Each acquired card reduces it by 5 seconds." },
     "section": {
       "title": "Skill"
     },
@@ -14354,7 +14379,14 @@
     "10600646": { "name": "Lake Dweller" },
     "10600647": { "name": "Madness-Bearing Black Goat" },
     "10600648": { "name": "Maze Hospitality" },
-    "10600649": { "name": "Proclamation of the Void" }
+    "10600649": { "name": "Proclamation of the Void" },
+    "10600658": { "name": "Black Slash" },
+    "10600659": { "name": "Ultimate Triple Slash" },
+    "10600660": { "name": "Anchor Smash" },
+    "10600661": { "name": "Gun Break" },
+    "10600662": { "name": "Weapon Change" },
+    "10600663": { "name": "Reinforcer" },
+    "10600664": { "name": "Fury" }
   },
   "equip": {
     "11800001": {

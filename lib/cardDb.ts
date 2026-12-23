@@ -15413,6 +15413,93 @@ export const cards: Record<string, Card> =
       "ExCondList": [],
       "ExActList": [],
       "tagList": []
+    },
+    "10600658": {
+      "id": 10600658,
+      "idCN": "00原版/05五星/格林/S",
+      "name": "card.10600658.name",
+      "color": "Red",
+      "cost_SN": 50000,
+      "cardType": "Special",
+      "ExCondList": [],
+      "ExActList": [],
+      "tagList": []
+    },
+    "10600659": {
+      "id": 10600659,
+      "idCN": "00原版/05五星/格林/A",
+      "name": "card.10600659.name",
+      "color": "Red",
+      "cost_SN": 20000,
+      "cardType": "Normal",
+      "ExCondList": [],
+      "ExActList": [],
+      "tagList": []
+    },
+    "10600660": {
+      "id": 10600660,
+      "idCN": "00原版/05五星/格林/A-1",
+      "name": "card.10600660.name",
+      "color": "Red",
+      "cost_SN": 20000,
+      "cardType": "Derive",
+      "ExCondList": [],
+      "ExActList": [],
+      "tagList": []
+    },
+    "10600661": {
+      "id": 10600661,
+      "idCN": "00原版/05五星/格林/A-2",
+      "name": "card.10600661.name",
+      "color": "Red",
+      "cost_SN": 0,
+      "cardType": "Derive",
+      "ExCondList": [],
+      "ExActList": [],
+      "tagList": []
+    },
+    "10600662": {
+      "id": 10600662,
+      "idCN": "00原版/05五星/格林/B",
+      "name": "card.10600662.name",
+      "color": "Purple",
+      "cost_SN": 0,
+      "cardType": "Normal",
+      "ExCondList": [
+        {
+          "condId": 96200031,
+          "des": 80608005,
+          "interValNum": 12,
+          "isNumCond": true,
+          "minNum": 0,
+          "numDuration": 1,
+          "typeEnum": "number"
+        }
+      ],
+      "ExActList": [],
+      "tagList": []
+    },
+    "10600663": {
+      "id": 10600663,
+      "idCN": "00原版/05五星/格林/B-1",
+      "name": "card.10600663.name",
+      "color": "Purple",
+      "cost_SN": 30000,
+      "cardType": "Derive",
+      "ExCondList": [],
+      "ExActList": [],
+      "tagList": []
+    },
+    "10600664": {
+      "id": 10600664,
+      "idCN": "00原版/05五星/格林/B-2",
+      "name": "card.10600664.name",
+      "color": "Purple",
+      "cost_SN": 30000,
+      "cardType": "Derive",
+      "ExCondList": [],
+      "ExActList": [],
+      "tagList": []
     }
   } as const;
 
