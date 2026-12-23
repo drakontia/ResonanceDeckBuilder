@@ -80,6 +80,9 @@ describe("Character 10001610 (Grimm)", () => {
     for (const skillId of [...primarySkillIds, ...relatedSkillIds]) {
       expect(images[`skill_${skillId}`]).toBeTruthy()
     }
+    expect(images["skill_12305351"]).toBe(
+      "https://resonance.wikiru.jp/attach2/E382B0E383AAE383A0_6861736539325F312E706E67.png",
+    )
     for (const talentId of talentIds) {
       expect(images[`talent_${talentId}`]).toBeTruthy()
     }
