@@ -12601,6 +12601,8 @@
     "12305281": { "name": "Play", "description": "Mabel idly plays with the pieces.", "detailDescription": "Cannot be counted against the hand limit, erased, or transformed. While in the hand, Mabel does not perform normal attacks." },
     "12305282": { "name": "Maze Hospitality", "description": "Draw a card and randomly activate Rook, Knight, or Pawn.", "detailDescription": "Draw 1 card and randomly activate Rook, Knight, or Pawn. Rook deals 12000% Dark damage; Pawn restores HP equal to 600% of Mabel's ATK." },
     "12305284": { "name": "Proclamation of the Void", "description": "Leader skill.", "detailDescription": "Cooldown: 35 seconds. Gaining a skill card or a familiar activating a skill reduces the cooldown by 3 seconds.", "leaderCardConditionDesc": "Cooldown: 35 seconds. Gaining a skill card or a familiar activating a skill reduces the cooldown by 3 seconds." },
+    "12305285": { "name": "Rabbit's Pocket Watch", "description": "At the start of each enemy wave, reduces the Leader Skill cooldown by 50 seconds.", "detailDescription": "At the start of each enemy wave, reduces the Leader Skill cooldown by 50 seconds." },
+    "12305286": { "name": "Mystery of the Night Sky", "description": "At battle start, increases healing received by 30% and natural Cost recovery speed by 30%. Using a Dark card has a 50% chance to trigger it once more, once per deck cycle.", "detailDescription": "Activates at battle start, increasing healing received by 30% and natural Cost recovery speed by 30%.<br></br>Using a Dark card gives a 50% chance to trigger an additional activation, up to once per deck cycle." },
     "12305347": { "name": "Ultimate Triple Slash", "description": "Consecutive casts change effects and deal Dark damage.", "detailDescription": "Deal Dark damage in three forms and gain Soul Devourer stacks." },
     "12305348": { "name": "Weapon Change", "description": "Switch between Vopalian Sword and Deep-Sea Knight Anchor.", "detailDescription": "The starting weapon is Vopalian Sword. Switching adds the corresponding card to the hand.", "leaderCardConditionDesc": "Play directly" },
     "12305349": { "name": "Anchor Smash", "description": "Smash the anchor for 5900% Dark damage and status effects.", "detailDescription": "Deals 5900% Dark damage and triggers Stun, Severe Injury, or Shatter." },
@@ -17165,6 +17167,24 @@
       "getway": {
         "0": {
           "displayName": "Limited-time collaboration event \"Inside and Outside the Miniature Garden\" - Book Return Desk"
+        }
+      }
+    },
+    "11800321": {
+      "name": "Rabbit's Pocket Watch",
+      "des": "A mysterious pocket watch carried by a white rabbit. Tick, tock, tick, tock... The hands turn back toward the hour promised before.<br></br>[Unique equipment]",
+      "getway": {
+        "0": {
+          "displayName": "Collaboration limited-time event \"Winter Tower\" - Item Exchange Shop"
+        }
+      }
+    },
+    "11800322": {
+      "name": "Mystery of the Night Sky",
+      "des": "Infinite mysteries woven into the night sky. ... Wouldn't you know what this is?<br></br>[Unique equipment]",
+      "getway": {
+        "0": {
+          "displayName": "Collaboration limited-time event \"Winter Tower\" - Item Exchange Shop"
         }
       }
     },

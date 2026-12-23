@@ -1,4 +1,6 @@
 export const images: Record<string, string> = {
+  "equip_11800321": "https://resonance.wikiru.jp/attach2/696D67_E382A6E382B5E382AEE381AEE68790E4B8ADE69982E8A8885F742E706E67.png",
+  "equip_11800322": "https://resonance.wikiru.jp/attach2/696D67_E5A49CE7A9BAE381AEE7A59EE7A7985F742E706E67.png",
   "equip_11800402": "https://resonance.wikiru.jp/attach2/696D67_E7B78BE99BB7E381AEE5BE8B5F742E706E67.png",
   "equip_11800403": "https://resonance.wikiru.jp/attach2/696D67_E6BC86E9BB92E381AEE588835F742E706E67.png",
   "skill_12300749": "images/thunderNova.png",

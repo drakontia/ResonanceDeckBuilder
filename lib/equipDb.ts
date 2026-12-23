@@ -6687,6 +6687,48 @@ export const equipments: Record<string, Equipment> =
       }
     ]
   },
+  "11800321": { // ウサギの懐中時計
+    "id": 11800321,
+    "name": "equip.11800321.name",
+    "des": "equip.11800321.des",
+    "equipTagId": 12600162,
+    "quality": "Orange",
+    "skillList": [
+      {
+        "skillId": 12305285
+      }
+    ],
+    "Getway": [
+      {
+        "DisplayName": "equip.11800321.getway.0.displayName",
+        "FromLevel": -1,
+        "UIName": "",
+        "Way3": "",
+        "funcId": 4294967295
+      }
+    ]
+  },
+  "11800322": { // 夜空の神秘
+    "id": 11800322,
+    "name": "equip.11800322.name",
+    "des": "equip.11800322.des",
+    "equipTagId": 12600162,
+    "quality": "Orange",
+    "skillList": [
+      {
+        "skillId": 12305286
+      }
+    ],
+    "Getway": [
+      {
+        "DisplayName": "equip.11800322.getway.0.displayName",
+        "FromLevel": -1,
+        "UIName": "",
+        "Way3": "",
+        "funcId": 4294967295
+      }
+    ]
+  },
   "11800402": { // 緋雷の律
     "id": 11800402,
     "name": "equip.11800402.name",
