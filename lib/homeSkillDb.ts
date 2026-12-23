@@ -2298,6 +2298,27 @@ export const homeSkills: Record<string, HomeSkill> =
     "desc": "home_skill.83900331.desc",
     "param": 0.15,
     "homeSkillType": "AddSpecQty"
+  },
+  "83900332": {
+    "id": 83900332,
+    "name": "home_skill.83900332.name",
+    "desc": "home_skill.83900332.desc",
+    "param": 0.03,
+    "homeSkillType": "AddSpecQty"
+  },
+  "83900333": {
+    "id": 83900333,
+    "name": "home_skill.83900333.name",
+    "desc": "home_skill.83900333.desc",
+    "param": 20,
+    "homeSkillType": "RiseSpaceLimited"
+  },
+  "83900334": {
+    "id": 83900334,
+    "name": "home_skill.83900334.name",
+    "desc": "home_skill.83900334.desc",
+    "param": 0.05,
+    "homeSkillType": "AddSpecQty"
   }
 } as const
 
