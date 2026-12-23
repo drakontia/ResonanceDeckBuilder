@@ -1784,7 +1784,7 @@ export const images: Record<string, string> = {
   "skill_12305349": "https://resonance.wikiru.jp/attach2/E382B0E383AAE383A0_6861736569315F312E706E67.png",
   "skill_12305350": "https://resonance.wikiru.jp/attach2/E382B0E383AAE383A0_6861736569315F322E706E67.png",
   "skill_12305348": "https://resonance.wikiru.jp/attach2/E382B0E383AAE383A0_736B696C6C322E706E67.png",
-  "skill_12305351": "https://resonance.wikiru.jp/attach2/E382B0E383AAE383A0_6861736569325F315F302E706E67.png",
+  "skill_12305351": "https://resonance.wikiru.jp/attach2/E382B0E383AAE383A0_6861736539325F312E706E67.png",
   "skill_12305352": "https://resonance.wikiru.jp/attach2/E382B0E383AAE383A0_736B696C6C332E706E67.png",
   "talent_12824061": "https://resonance.wikiru.jp/attach2/E382B0E383AAE383A0_7265736F6E616E6365312E706E67.png",
   "talent_12824062": "https://resonance.wikiru.jp/attach2/E382B0E383AAE383A0_7265736F6E616E6365322E706E67.png",
