@@ -60237,13 +60237,13 @@ export const skills: Record<string, Skill> = {
   },
   "12301825": {
     "id": 12301825,
-    "name": "skill..name",
-    "mod": "被动技能",
-    "description": "skill..description",
-    "detailDescription": "skill.detailDescription",
+    "name": "skill.12301825.name",
+    "mod": "主动技能",
+    "description": "skill.12301825.description",
+    "detailDescription": "skill.12301825.detailDescription",
     "ExSkillList": [],
-    "cardID": null,
-    "leaderCardConditionDesc": "skill.leaderCardConditionDesc",
+    "cardID": 10600662,
+    "leaderCardConditionDesc": "skill.12301825.leaderCardConditionDesc",
     "desParamList": [],
     "skillParamList": []
   },
@@ -102964,7 +102964,7 @@ export const skills: Record<string, Skill> = {
     "description": "skill.12305347.description",
     "detailDescription": "skill.12305347.detailDescription",
     "ExSkillList": [],
-    "cardID": 10600659,
+    "cardID": 10600663,
     "leaderCardConditionDesc": "skill.leaderCardConditionDesc",
     "desParamList": [],
     "skillParamList": []
@@ -102976,7 +102976,7 @@ export const skills: Record<string, Skill> = {
     "description": "skill.12305348.description",
     "detailDescription": "skill.12305348.detailDescription",
     "ExSkillList": [],
-    "cardID": 10600662,
+    "cardID": 10600664,
     "leaderCardConditionDesc": "skill.leaderCardConditionDesc",
     "desParamList": [],
     "skillParamList": []
@@ -102988,7 +102988,7 @@ export const skills: Record<string, Skill> = {
     "description": "skill.12305349.description",
     "detailDescription": "skill.12305349.detailDescription",
     "ExSkillList": [],
-    "cardID": 10600660,
+    "cardID": 10600659,
     "leaderCardConditionDesc": "skill.leaderCardConditionDesc",
     "desParamList": [],
     "skillParamList": []
@@ -103000,7 +103000,7 @@ export const skills: Record<string, Skill> = {
     "description": "skill.12305350.description",
     "detailDescription": "skill.12305350.detailDescription",
     "ExSkillList": [],
-    "cardID": 10600661,
+    "cardID": 10600660,
     "leaderCardConditionDesc": "skill.leaderCardConditionDesc",
     "desParamList": [],
     "skillParamList": []
@@ -103012,7 +103012,7 @@ export const skills: Record<string, Skill> = {
     "description": "skill.12305351.description",
     "detailDescription": "skill.12305351.detailDescription",
     "ExSkillList": [],
-    "cardID": 10600663,
+    "cardID": 10600661,
     "leaderCardConditionDesc": "skill.leaderCardConditionDesc",
     "desParamList": [],
     "skillParamList": []
