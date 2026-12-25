@@ -9929,8 +9929,8 @@ export const characters: Record<string, Character> =
     "sideId": 12600023,
     "passiveSkillList": [],
     "skillList": [
-      { "num": 3, "skillId": 12305347 },
-      { "num": 1, "skillId": 12305348 },
+      { "num": 3, "skillId": 12301825 },
+      { "num": 1, "skillId": 12305349 },
       { "num": 1, "skillId": 12305352 }
     ],
     "tk_SN": null,
