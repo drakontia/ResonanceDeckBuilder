@@ -37,6 +37,15 @@ describe("Character 10001610 (Grimm)", () => {
     expect(charSkillMap["10001610"].relatedSkills).toEqual(relatedSkillIds)
   })
 
+  it("distinguishes weapon change from the Fury derived card", () => {
+    expect(skills["12305348"].cardID).toBe(10600662)
+    expect(cards["10600662"].cardType).toBe("Normal")
+    expect(cards["10600664"].cardType).toBe("Derive")
+    expect(charSkillMap["10001610"].derivedCards).toEqual([
+      { cardId: 10600664, skillId: 12305348 },
+    ])
+  })
+
   it("registers shared-code skill and card IDs", () => {
     for (const skillId of [...primarySkillIds, ...relatedSkillIds]) {
       expect(skills[skillId.toString()]).toBeDefined()
