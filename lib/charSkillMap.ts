@@ -1132,7 +1132,11 @@ export const charSkillMap: Record<string, SkillMap> = {
   "10001610": {
     "skills": [12301825, 12305349, 12305352],
     "relatedSkills": [12305347, 12305348, 12305350, 12305351],
-    "notFromCharacters": []
+    "notFromCharacters": [],
+    "derivedCards": [
+      { "cardId": 10600663, "skillId": 12305347 },
+      { "cardId": 10600664, "skillId": 12305348 }
+    ]
   },
 } as const
 

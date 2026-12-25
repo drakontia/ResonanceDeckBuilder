@@ -154,6 +154,13 @@ export function useDeckBuilderPage(urlDeckCode: string | null) {
         })
       }
 
+      if (charSkillMap.derivedCards) {
+        charSkillMap.derivedCards.forEach(({ cardId, skillId }) => {
+          if (shouldHideSkillFromUi(charId, skillId)) return
+          cardSet.add(cardId.toString())
+        })
+      }
+
       if (charSkillMap.notFromCharacters && Array.isArray(charSkillMap.notFromCharacters)) {
         charSkillMap.notFromCharacters.forEach((skillId: number) => {
           const skill = data.skills[skillId.toString()]

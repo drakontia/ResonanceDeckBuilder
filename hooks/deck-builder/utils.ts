@@ -128,6 +128,24 @@ export function getAvailableCardIds(
       });
     }
 
+    if (charSkillMap.derivedCards) {
+      charSkillMap.derivedCards.forEach(({ cardId, skillId }) => {
+        if (shouldHideSkillFromUi(charId, skillId)) return
+
+        const cardIdString = cardId.toString()
+        availableCardIds.add(cardIdString)
+        cardSources.push({
+          cardId: cardIdString,
+          source: {
+            type: "passive",
+            id: charId,
+            skillId,
+            slotIndex,
+          }
+        })
+      })
+    }
+
     if (charSkillMap.notFromCharacters) {
       charSkillMap.notFromCharacters.forEach((skillId: number) => {
         const skill = data.skills[skillId.toString()];

@@ -143,6 +143,14 @@ export function useDeckBuilder(data: Database | null) {
         })
       }
 
+      if (charSkillMap.derivedCards) {
+        charSkillMap.derivedCards.forEach(({ cardId, skillId }) => {
+          if (shouldHideSkillFromUi(characterId, skillId)) return
+
+          addCard(cardId.toString(), "passive", characterId, { skillId, ownerId: characterId })
+        })
+      }
+
       // 새로운 구조: notFromCharacters 배열 처리 - ownerId를 10000001로 설정
       if (charSkillMap.notFromCharacters) {
         charSkillMap.notFromCharacters.forEach((skillId: number) => {
@@ -846,6 +854,13 @@ export function useDeckBuilder(data: Database | null) {
           if (skill && skill.cardID) {
             cardSet.add(skill.cardID.toString())
           }
+        })
+      }
+
+      if (charSkillMap.derivedCards) {
+        charSkillMap.derivedCards.forEach(({ cardId, skillId }) => {
+          if (shouldHideSkillFromUi(charId, skillId)) return
+          cardSet.add(cardId.toString())
         })
       }
 

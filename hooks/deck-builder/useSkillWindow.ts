@@ -102,7 +102,14 @@ export function useSkillWindow({
     activeCards.forEach((cardInfo) => {
       let isDerived = true
 
-      if (cardInfo.selectedCard.skillId) {
+      const derivedCard = data.charSkillMap
+        ? Object.values(data.charSkillMap).flatMap((skillMap) => skillMap.derivedCards ?? [])
+          .some((item) => item.cardId.toString() === cardInfo.selectedCard.id)
+        : false
+
+      if (derivedCard) {
+        isDerived = true
+      } else if (cardInfo.selectedCard.skillId) {
         for (const charId in data.charSkillMap) {
           const charSkillMap = data.charSkillMap[charId]
 

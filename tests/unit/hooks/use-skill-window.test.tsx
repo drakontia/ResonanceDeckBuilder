@@ -52,6 +52,32 @@ describe("useSkillWindow", () => {
     expect(sources.sort()).toEqual(["derived", "normal"].sort())
   })
 
+  it("treats cards listed as derived as derived even when their skill is a character skill", () => {
+    const { result } = renderHook(() =>
+      useSkillWindow({
+        selectedCards: [{ id: "2", useType: 1, useParam: -1, skillId: 10 }],
+        availableCards: [
+          {
+            card: { id: 2 },
+            extraInfo: { name: "Derived", desc: "", cost: 0, amount: 1 },
+          },
+        ],
+        onUpdateCardSettings: vi.fn(),
+        data: {
+          charSkillMap: {
+            "1": {
+              skills: [10],
+              derivedCards: [{ cardId: 2, skillId: 10 }],
+            },
+          },
+        },
+      }),
+    )
+
+    expect(result.current.normalCards).toEqual([])
+    expect(result.current.derivedCards).toHaveLength(1)
+  })
+
   it("handles drag start and end", () => {
     const onUpdateCardSettings = vi.fn()
     const container = document.createElement("div")

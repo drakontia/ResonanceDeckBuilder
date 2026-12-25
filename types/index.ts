@@ -97,6 +97,10 @@ export interface SkillMap {
   skills: number[]
   relatedSkills: number[]
   notFromCharacters: number[]
+  derivedCards?: Array<{
+    cardId: number
+    skillId: number
+  }>
 }
 
 // Breakthrough Types
