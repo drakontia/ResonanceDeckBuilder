@@ -3,6 +3,7 @@
     "title": "共鸣卡组构建器",
     "description": "轻松创建和分享您的共鸣卡组"
   },
+  "loading": "加载中...",
   "deck_copied": "已复制",
   "deck_loaded": "已加载",
   "characters_sorted": "已排序",

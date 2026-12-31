@@ -3,6 +3,7 @@
     "title": "레조넌스 덱 빌더",
     "description": "레조넌스 덱을 쉽게 만들고 공유하세요"
   },
+  "loading": "불러오는 중...",
   "deck_loaded": "불러왔습니다.",
   "deck_saved": "저장되었습니다.",
   "characters_sorted": "정렬되었습니다.",
