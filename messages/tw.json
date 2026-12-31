@@ -3,6 +3,7 @@
     "title": "共鳴牌組構建器",
     "description": "輕鬆創建和分享您的共鳴牌組"
   },
+  "loading": "載入中...",
   "deck_loaded": "已加載",
   "characters_sorted": "已排序",
   "deck_saved": "已保存",

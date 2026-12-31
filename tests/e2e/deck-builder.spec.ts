@@ -124,6 +124,32 @@ test("switches between skill and deck statistics tabs", async ({ page }) => {
   await expect(page.getByText("スキルカードなし", { exact: true })).toBeVisible()
 })
 
+test("loads every supported locale", async ({ page }) => {
+  for (const locale of ["jp", "en", "ko", "cn", "tw"]) {
+    await page.goto(`/${locale}`)
+    await expect(page).toHaveURL(new RegExp(`/${locale}(?:\\?|$)`))
+    await expect(page.locator(".capture-content")).toBeVisible()
+  }
+})
+
+test("shows battle settings on a mobile viewport", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 })
+  await page.goto("/jp")
+
+  await expect(page.locator(".capture-content")).toBeVisible()
+  await expect(page.locator("#isLeaderCardOn")).toBeAttached()
+  await expect(page.locator("#isSpCardOn")).toBeAttached()
+
+  await page.locator("#isLeaderCardOn").check()
+  await expect(page.locator("#isLeaderCardOn")).toBeChecked()
+
+  await page.locator("#isSpCardOn").check()
+  await expect(page.locator("#isSpCardOn")).toBeChecked()
+
+  const documentWidth = await page.evaluate(() => document.documentElement.scrollWidth)
+  expect(documentWidth).toBeLessThanOrEqual(390)
+})
+
 const GAME_PRESET = {
   roleList: [10000004, -1, -1, -1, -1],
   header: 10000004,

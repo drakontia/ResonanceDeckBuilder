@@ -89,6 +89,19 @@ Import deck codes copied in-game, edit them on the site, and export them back in
 
 ---
 
+## 🧪 E2Eテスト
+
+Playwrightでブラウザ上の主要フローをテストします。
+
+```bash
+pnpm exec playwright install chromium
+pnpm test:e2e
+```
+
+失敗時のスクリーンショット、動画、トレースは `test-results/` と `playwright-report/` に保存されます。
+
+---
+
 ## 🔗 デプロイ
 
 ### Vercel
