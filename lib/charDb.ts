@@ -9965,5 +9965,49 @@ export const characters: Record<string, Character> =
       { "id": 83900333, "nextIndex": 0, "resonanceLv": 4 },
       { "id": 83900334, "nextIndex": 4294967295, "resonanceLv": 5 }
     ]
+  },
+  "10001611": {
+    "id": 10001611,
+    "name": "char.10001611.name",
+    "quality": "FiveStar",
+    "sideId": 12600023,
+    "passiveSkillList": [],
+    "skillList": [
+      { "num": 4, "skillId": 12305364 },
+      { "num": 1, "skillId": 12305365 },
+      { "num": 1, "skillId": 12305366 }
+    ],
+    "tk_SN": null,
+    "hp_SN": 75200000000,
+    "def_SN": 705000000,
+    "atk_SN": 846000000,
+    "talentList": [
+      { "talentId": 12824066 },
+      { "talentId": 12824067 },
+      { "talentId": 12824068 },
+      { "talentId": 12824069 },
+      { "talentId": 12824070 }
+    ],
+    "breakthroughList": [
+      { "breakthroughId": 12101578 },
+      { "breakthroughId": 12101579 },
+      { "breakthroughId": 12101580 },
+      { "breakthroughId": 12101581 },
+      { "breakthroughId": 12101582 },
+      { "breakthroughId": 12101583 }
+    ],
+    "line": 1,
+    "identity": "char.10001611.identity",
+    "ability": "char.10001611.ability",
+    "equipmentSlotList": [
+      { "tagID": 12600155 },
+      { "tagID": 12600161 },
+      { "tagID": 12600162 }
+    ],
+    "homeSkillList": [
+      { "id": 83900335, "nextIndex": 3, "resonanceLv": 1 },
+      { "id": 83900336, "nextIndex": 0, "resonanceLv": 4 },
+      { "id": 83900337, "nextIndex": 4294967295, "resonanceLv": 5 }
+    ]
   }
 } as const

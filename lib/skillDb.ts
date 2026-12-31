@@ -103029,6 +103029,42 @@ export const skills: Record<string, Skill> = {
     "desParamList": [],
     "skillParamList": []
   },
+  "12305364": {
+    "id": 12305364,
+    "name": "skill.12305364.name",
+    "mod": "主动技能",
+    "description": "skill.12305364.description",
+    "detailDescription": "skill.12305364.detailDescription",
+    "ExSkillList": [],
+    "cardID": 10600667,
+    "leaderCardConditionDesc": "skill.leaderCardConditionDesc",
+    "desParamList": [],
+    "skillParamList": []
+  },
+  "12305365": {
+    "id": 12305365,
+    "name": "skill.12305365.name",
+    "mod": "主动技能",
+    "description": "skill.12305365.description",
+    "detailDescription": "skill.12305365.detailDescription",
+    "ExSkillList": [],
+    "cardID": 10600666,
+    "leaderCardConditionDesc": "skill.leaderCardConditionDesc",
+    "desParamList": [],
+    "skillParamList": []
+  },
+  "12305366": {
+    "id": 12305366,
+    "name": "skill.12305366.name",
+    "mod": "主动技能",
+    "description": "skill.12305366.description",
+    "detailDescription": "skill.12305366.detailDescription",
+    "ExSkillList": [],
+    "cardID": 10600665,
+    "leaderCardConditionDesc": "skill.12305366.leaderCardConditionDesc",
+    "desParamList": [],
+    "skillParamList": []
+  },
 } as const
 
 export default skills

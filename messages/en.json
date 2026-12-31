@@ -717,6 +717,11 @@
       "name": "Grimm",
       "identity": "???",
       "ability": "???"
+    },
+    "10001611": {
+      "name": "Mary Ann",
+      "identity": "Of course, I'm a cute maid!",
+      "ability": "I'm the strongest!"
     }
   },
   "break": {
@@ -3422,7 +3427,13 @@
     "12101574": { "name": "Soul Wayfarer", "desc": "Gain Netherlight damage and trigger soul arrows." },
     "12101575": { "name": "Fighting Spirit", "desc": "ATK +150, DEF +150, HP +15%" },
     "12101576": { "name": "All Curse", "desc": "Reduces enemy final damage and strengthens Soul Arrows." },
-    "12101577": { "name": "Meteor Swarm", "desc": "Triggers effects based on Grimm's SEN state." }
+    "12101577": { "name": "Meteor Swarm", "desc": "Triggers effects based on Grimm's SEN state." },
+    "12101578": { "name": "Basic Awakening", "desc": "Basic awakening." },
+    "12101579": { "name": "Fairy's Kiss", "desc": "When Punch the Belly activates, ATK of all allies increases by 5%, up to 60%." },
+    "12101580": { "name": "Leif Ring", "desc": "Dodge Rate +20%. On dodge or Leader Skill activation, deal extra Dark damage to the enemy with the most Rewrite stacks." },
+    "12101581": { "name": "Fighting Spirit", "desc": "ATK +150, DEF +150, HP +15%." },
+    "12101582": { "name": "My Way of Showing Love", "desc": "When Punch the Belly activates, draw 1 card. Each skill hit has a 20% chance to trigger Rend and grant 1 cost." },
+    "12101583": { "name": "Mary Ann's Branch Staff", "desc": "During Lost Empire, damage taken increases by 5% per Rewrite stack. Mary Ann ignores all status ailments and enemies cannot gain new buffs." }
   },
   "talent": {
     "12800002": {
@@ -5370,7 +5381,12 @@
     "12824062": { "name": "Requiem", "desc": "Becomes invincible near death, draws cards, and restores HP and SEN." },
     "12824063": { "name": "Vitality", "desc": "HP +35%" },
     "12824064": { "name": "Gun Break", "desc": "Gun Break activates after damage is nullified or Red Riding Hood triggers Side-by-Side." },
-    "12824065": { "name": "Despair Soul", "desc": "In MAD or INSANE state, skill cards trigger additional Netherlight damage." }
+    "12824065": { "name": "Despair Soul", "desc": "In MAD or INSANE state, skill cards trigger additional Netherlight damage." },
+    "12824066": { "name": "Fairy's Breath", "desc": "Using Discard Hand restores 50% HP. On near-death, restore 100% HP and heal allies by 10%; up to 5 times." },
+    "12824067": { "name": "Soul Arrow", "desc": "When HP decreases by 5%, fire a Soul Arrow at the enemy with the highest HP." },
+    "12824068": { "name": "Vitality", "desc": "HP +35%" },
+    "12824069": { "name": "A Fairy Tale for You", "desc": "At each deck cycle, place Cherished Misfortune on top. On wave change or deck cycle, Discard Hand becomes immediately available." },
+    "12824070": { "name": "Leif Branch Staff", "desc": "Dodge attacks with 10% chance. On dodge, fire Soul Arrow and restore 10% HP to all allies." }
   },
   "home_skill": {
     "83900001": {
@@ -6570,7 +6586,10 @@
     "83900331": { "name": "Master Key+", "desc": "Purchase limit for all trade goods +%s%%." },
     "83900332": { "name": "Abyss Walker", "desc": "Dispatch Iron Alliance coin income +%s%%." },
     "83900333": { "name": "Weapon Trading", "desc": "Purchase limit for military trade goods +%s." },
-    "83900334": { "name": "Abyss Walker+", "desc": "Dispatch Iron Alliance coin income +%s%%." }
+    "83900334": { "name": "Abyss Walker+", "desc": "Dispatch Iron Alliance coin income +%s%%." },
+    "83900335": { "name": "Fairy Dance", "desc": "Passenger revenue +3.0%." },
+    "83900336": { "name": "Fairy's Prison", "desc": "Correction center bonus production +2.0%." },
+    "83900337": { "name": "Fairy Dance+", "desc": "Passenger revenue +5.0%." }
   },
   "skill": {
     "12300001": {
@@ -12610,6 +12629,9 @@
     "12305350": { "name": "Reinforcer", "description": "For 12 seconds, add 10% additional elemental damage to skill damage.", "detailDescription": "Expires after use. Additional damage is 10% of the relevant hit." },
     "12305351": { "name": "Fury", "description": "Enter Fury for 12 seconds and make the Leader Skill immediately usable.", "detailDescription": "Maintain Rampage and Agitation while triggering Anchor Smash once more. Expires after use." },
     "12305352": { "name": "Black Slash", "description": "Leader skill.", "detailDescription": "Deal four 7100% Dark hits and gain Soul Devourer.", "leaderCardConditionDesc": "Cooldown: 30 seconds. Each acquired card reduces it by 5 seconds." },
+    "12305364": { "name": "Punch the Belly", "description": "Punch Mary Ann's belly and restore the whole team.", "detailDescription": "Deal damage equal to 15–25% of HP and restore 10% HP to every ally for each card in hand. Counts as activated when discarded." },
+    "12305365": { "name": "Cherished Misfortune", "description": "Draw cards, mark an enemy, and apply Rewrite.", "detailDescription": "Draw 2 cards and mark 1 enemy. Deal damage as many times as the drawn cards' total cost and apply the same number of Rewrite stacks. Each stack reduces DEF by 1%, up to 20." },
+    "12305366": { "name": "Lost Empire", "description": "Deploy the Lost Empire.", "detailDescription": "Lasts 10 seconds. Allies deal 50% more Netherlight/Dark damage and hit all enemies every 2 seconds to trigger Rending.", "leaderCardConditionDesc": "Cooldown: 35 seconds. Each spent cost reduces cooldown by 1 second. Using a skill card reduces cooldown by 5 seconds, excluding Leader Skills." },
     "section": {
       "title": "Skill"
     },
@@ -14389,7 +14411,10 @@
     "10600661": { "name": "Fury" },
     "10600662": { "name": "Ultimate Triple Slash" },
     "10600663": { "name": "Anchor Smash" },
-    "10600664": { "name": "Fury" }
+    "10600664": { "name": "Fury" },
+    "10600665": { "name": "Lost Empire" },
+    "10600666": { "name": "Cherished Misfortune" },
+    "10600667": { "name": "Punch the Belly" }
   },
   "equip": {
     "11800001": {
