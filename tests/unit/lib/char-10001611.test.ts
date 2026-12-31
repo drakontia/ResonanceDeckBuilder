@@ -1,6 +1,9 @@
 import { readFileSync } from "node:fs"
 import { join } from "node:path"
 
+import { createElement, Fragment } from "react"
+import { renderToStaticMarkup } from "react-dom/server"
+import { createTranslator } from "next-intl"
 import { describe, expect, it } from "vitest"
 
 import { cards } from "@/lib/cardDb"
@@ -11,6 +14,7 @@ import { breakthroughs } from "@/lib/breakDb"
 import { talents } from "@/lib/talentDb"
 import { homeSkills } from "@/lib/homeSkillDb"
 import { images } from "@/lib/imgDb"
+import jpMessages from "@/messages/jp.json"
 
 const primarySkillIds = [12305364, 12305365, 12305366]
 const cardIds = [10600667, 10600666, 10600665]
@@ -144,6 +148,15 @@ describe("Character 10001611 (Mary Ann)", () => {
     expect(homeSkills["83900337"]).toMatchObject({ param: 0.05, homeSkillType: "AddSpecQty" })
   })
 
+  it("renders the full Punch the Belly description with line breaks", () => {
+    const t = createTranslator({ locale: "jp", messages: jpMessages })
+    const description = t.rich("skill.12305364.description", { br: () => createElement("br") })
+
+    expect(renderToStaticMarkup(createElement(Fragment, null, description))).toBe(
+      "「うぐっ……！ひどいよぉ！ボクはお手伝いしてるだけなのにっ！」<br/>メアリィ・アンの腹を思いっきり殴り、HPの15～25%に相当するダメージを与える<br/>手札1枚につき、味方全体のHPを10%回復する<br/>このカードが捨てられた場合、発動したと判定される",
+    )
+  })
+
   it("matches the full Issue 159 Japanese skill text", () => {
     const messages = JSON.parse(
       readFileSync(join(process.cwd(), "messages", "jp.json"), "utf8"),
@@ -155,7 +168,8 @@ describe("Character 10001611 (Mary Ann)", () => {
     }
 
     expect(messages.skill["12305364"]).toMatchObject({
-      description: "うぐっ……！ひどいよぉ！ボクはお手伝いしてるだけなのにっ！",
+      description:
+        "「うぐっ……！ひどいよぉ！ボクはお手伝いしてるだけなのにっ！」<br></br>メアリィ・アンの腹を思いっきり殴り、HPの15～25%に相当するダメージを与える<br></br>手札1枚につき、味方全体のHPを10%回復する<br></br>このカードが捨てられた場合、発動したと判定される",
       detailDescription:
         "メアリィ・アンの腹を思いっきり殴り、HPの15～25%に相当するダメージを与える。手札1枚につき、味方全体のHPを10%回復する。このカードが捨てられた場合、発動したと判定される",
     })
