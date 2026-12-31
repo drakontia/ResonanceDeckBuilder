@@ -15500,6 +15500,39 @@ export const cards: Record<string, Card> =
       "ExCondList": [],
       "ExActList": [],
       "tagList": []
+    },
+    "10600665": {
+      "id": 10600665,
+      "idCN": "00原版/05五星/メアリィ・アン/C",
+      "name": "card.10600665.name",
+      "color": "Purple",
+      "cost_SN": 50000,
+      "cardType": "Normal",
+      "ExCondList": [],
+      "ExActList": [],
+      "tagList": []
+    },
+    "10600666": {
+      "id": 10600666,
+      "idCN": "00原版/05五星/メアリィ・アン/B",
+      "name": "card.10600666.name",
+      "color": "Yellow",
+      "cost_SN": 30000,
+      "cardType": "Normal",
+      "ExCondList": [],
+      "ExActList": [],
+      "tagList": []
+    },
+    "10600667": {
+      "id": 10600667,
+      "idCN": "00原版/05五星/メアリィ・アン/A",
+      "name": "card.10600667.name",
+      "color": "Green",
+      "cost_SN": 10000,
+      "cardType": "Normal",
+      "ExCondList": [],
+      "ExActList": [],
+      "tagList": []
     }
   } as const;
 

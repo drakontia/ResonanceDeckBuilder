@@ -1,0 +1,129 @@
+import { readFileSync } from "node:fs"
+import { join } from "node:path"
+
+import { describe, expect, it } from "vitest"
+
+import { cards } from "@/lib/cardDb"
+import { characters } from "@/lib/charDb"
+import { charSkillMap } from "@/lib/charSkillMap"
+import { skills } from "@/lib/skillDb"
+import { breakthroughs } from "@/lib/breakDb"
+import { talents } from "@/lib/talentDb"
+import { homeSkills } from "@/lib/homeSkillDb"
+import { images } from "@/lib/imgDb"
+
+const primarySkillIds = [12305364, 12305365, 12305366]
+const cardIds = [10600667, 10600666, 10600665]
+const talentIds = [12824066, 12824067, 12824068, 12824069, 12824070]
+const breakthroughIds = [12101578, 12101579, 12101580, 12101581, 12101582, 12101583]
+const homeSkillIds = [83900335, 83900336, 83900337]
+
+describe("Character 10001611 (Mary Ann)", () => {
+  it("registers the character and primary skill mapping", () => {
+    expect(characters["10001611"]).toMatchObject({
+      id: 10001611,
+      quality: "FiveStar",
+      line: 1,
+      identity: "char.10001611.identity",
+      ability: "char.10001611.ability",
+      skillList: [
+        { num: 4, skillId: 12305364 },
+        { num: 1, skillId: 12305365 },
+        { num: 1, skillId: 12305366 },
+      ],
+    })
+    expect(charSkillMap["10001611"].skills).toEqual(primarySkillIds)
+    expect(charSkillMap["10001611"].relatedSkills).toEqual([])
+  })
+
+  it("registers the shared-code skill and card IDs", () => {
+    for (const skillId of primarySkillIds) {
+      expect(skills[skillId.toString()]).toBeDefined()
+    }
+    expect(skills["12305366"].leaderCardConditionDesc).toBe(
+      "skill.12305366.leaderCardConditionDesc",
+    )
+    for (const cardId of cardIds) {
+      expect(cards[cardId.toString()]).toBeDefined()
+    }
+  })
+
+  it("registers the correct Mary Ann card properties", () => {
+    expect(cards["10600667"]).toMatchObject({
+      color: "Green",
+      cost_SN: 10000,
+      cardType: "Normal",
+    })
+    expect(cards["10600666"]).toMatchObject({
+      color: "Yellow",
+      cost_SN: 30000,
+      cardType: "Normal",
+    })
+    expect(cards["10600665"]).toMatchObject({
+      color: "Purple",
+      cost_SN: 50000,
+      cardType: "Normal",
+    })
+  })
+
+  it("registers resonance, awakening, and home-skill lists", () => {
+    const character = characters["10001611"]
+
+    expect(character.talentList?.map(({ talentId }) => talentId)).toEqual(talentIds)
+    expect(character.breakthroughList?.map(({ breakthroughId }) => breakthroughId)).toEqual(
+      breakthroughIds,
+    )
+    expect(character.homeSkillList?.map(({ id }) => id)).toEqual(homeSkillIds)
+    expect(breakthroughs[breakthroughIds[0].toString()].attributeList).toEqual([])
+    expect(breakthroughs[breakthroughIds[3].toString()].attributeList).toEqual([
+      { attributeType: "Atk", numType: "Number", num_SN: 150000000 },
+      { attributeType: "Def", numType: "Number", num_SN: 150000000 },
+      { attributeType: "Hp", numType: "Percent", num_SN: 150000 },
+    ])
+    expect(talentIds.every((talentId) => talents[talentId.toString()])).toBe(true)
+  })
+
+  it("registers Mary Ann images", () => {
+    expect(images["char_10001611"]).toBe(
+      "https://resonance.wikiru.jp/attach2/E383A1E382A2E383AAE382A3E383BBE382A2E383B3_E383A1E382A2E383AAE382A3E383BBE382A2E383B35F48616C662E706E67.png",
+    )
+    expect(images["skill_12305364"]).toBe(
+      "https://resonance.wikiru.jp/attach2/E383A1E382A2E383AAE382A3E383BBE382A2E383B3_736B696C6C312E706E67.png",
+    )
+    expect(images["skill_12305365"]).toBe(
+      "https://resonance.wikiru.jp/attach2/E383A1E382A2E383AAE382A3E383BBE382A2E383B3_736B696C6C322E706E67.png",
+    )
+    expect(images["skill_12305366"]).toBe(
+      "https://resonance.wikiru.jp/attach2/E383A1E382A2E383AAE382A3E383BBE382A2E383B3_736B696C6C332E706E67.png",
+    )
+    for (const talentId of talentIds) {
+      expect(images[`talent_${talentId}`]).toBeTruthy()
+    }
+    expect(images[`break_${breakthroughIds[2]}`]).toBe(
+      "https://resonance.wikiru.jp/attach2/E383A1E382A2E383AAE382A3E383BBE382A2E383B3_6177616B656E696E67325F312E706E67.png",
+    )
+    expect(images[`break_${breakthroughIds[4]}`]).toBe(
+      "https://resonance.wikiru.jp/attach2/E383A1E382A2E383AAE382A3E383BBE382A2E383B3_6177616B656E696E67345F312E706E67.png",
+    )
+  })
+
+  it.each(["jp", "en", "ko", "cn", "tw"])("has Mary Ann data in %s", (locale) => {
+    const messages = JSON.parse(
+      readFileSync(join(process.cwd(), "messages", `${locale}.json`), "utf8"),
+    ) as {
+      char: Record<string, { name: string; identity: string; ability: string }>
+    }
+
+    expect(messages.char["10001611"]).toMatchObject({
+      name: expect.any(String),
+      identity: expect.any(String),
+      ability: expect.any(String),
+    })
+  })
+
+  it("registers Mary Ann home skills", () => {
+    expect(homeSkills["83900335"]).toMatchObject({ param: 0.03, homeSkillType: "AddSpecQty" })
+    expect(homeSkills["83900336"]).toMatchObject({ param: 20, homeSkillType: "RiseSpaceLimited" })
+    expect(homeSkills["83900337"]).toMatchObject({ param: 0.05, homeSkillType: "AddSpecQty" })
+  })
+})
