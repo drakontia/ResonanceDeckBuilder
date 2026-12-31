@@ -78,9 +78,14 @@ flowchart TB
 スキルデータを`lib/skillDb.ts` に追加する。
 詳細は、[skill-db.md](./references/skill-db.md) を参照。
 
+### 説明文とリーダー条件
+
+- キャラクター詳細画面に表示されるのは `skill.{skillId}.description`（`skill.description`）の内容。依頼にある説明文は要約・省略せず、台詞や効果説明も含めて全文をこの欄に入れる。続きの文章を `detailDescription` に分割しない。
+- 説明文は対応する `messages/{locale}.json` の5言語すべてに登録し、キャラクター詳細画面で全文と改行が実際に表示されることを確認する。
+- リーダースキル条件は `leaderCardConditionDesc` と `skill.{skillId}.leaderCardConditionDesc` に登録し、通常の `description` に重複させない。条件を表示する箇所でも表示を確認する。
 
 > ⚠️ **よくあるミス（PR #56 の事例）**: リーダースキル条件付きスキルで `leaderCardConditionDesc` フィールドを書き忘れた（汎用キー `"skill.leaderCardConditionDesc"` を使ってしまった）。  
-> **対策**: リーダースキル条件があるスキルは必ず `"skill.{skillId}.leaderCardConditionDesc"` 形式のキーを使うこと。
+> **対策**: リーダースキル条件があるスキルは必ず `"skill.{skillId}.leaderCardConditionDesc"` 形式のキーを使い、説明文との重複がないことを確認する。
 
 ## Step 4: キャラクターとスキルのマッピングを更新する
 
@@ -95,6 +100,9 @@ flowchart TB
 カードデータを`lib/cardDb.ts` に追加する。
 詳細は、[card-db.md](./references/card-db.md) を参照。
 
+カードごとの優先度設定は固定選択肢に続いて `ExCondList`、`ExActList` の順で表示される。配列の順序と実際の表示を照合し、指定されていない選択肢を足したり、必要な選択肢を省いたりしないこと。
+
+> ⚠️ **優先度オプションの確認例（Issue #159）**: 「★とっておきの不幸」は固定選択肢の「直接出す」「このカードは使用禁止」に加え、「手札数≤」を0～11で設定できること。数値条件は `minNum: 0`, `interValNum: 12`, `numDuration: 1` とし、表示ラベルと選択可能な両端（0、11）を画面で確認する。詳細は[card-db.md](./references/card-db.md)を参照。
 
 ## Step 6: 覚醒スキルデータを更新する
 
@@ -164,7 +172,13 @@ flowchart TB
 
 ### スキルデータチェック
 
-- [ ] リーダーカード条件付きスキルの `leaderCardConditionDesc` が `"skill.{skillId}.leaderCardConditionDesc"` 形式のキーになっている（汎用キー `"skill.leaderCardConditionDesc"` を使っていない）
+- [ ] 依頼に記載されたスキル説明全文（台詞・効果・改行を含む）を `skill.{skillId}.description` に登録し、キャラクター詳細画面で最後まで表示されることを確認した（`detailDescription` に分割していない）
+- [ ] リーダーカード条件付きスキルの `leaderCardConditionDesc` が `"skill.{skillId}.leaderCardConditionDesc"` 形式のキーになっており、通常の `description` に同じ条件を重複させていない（汎用キー `"skill.leaderCardConditionDesc"` を使っていない）
+
+### カード優先度チェック
+
+- [ ] 優先度設定の表示順が固定選択肢の「直接出す」→「このカードは使用禁止」→ `ExCondList` の配列順 → `ExActList` の配列順になっている
+- [ ] 「とっておきの不幸」に指定された選択肢が揃い、「手札数≤」の数値を0～11の全範囲で選択できる（`minNum: 0`, `interValNum: 12`, `numDuration: 1`）ことを画面で確認した
 
 ### メッセージファイルチェック
 
