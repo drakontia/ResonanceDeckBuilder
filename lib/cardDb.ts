@@ -15520,7 +15520,17 @@ export const cards: Record<string, Card> =
       "cost_SN": 30000,
       "cardType": "Normal",
       "ExCondList": [],
-      "ExActList": [],
+      "ExActList": [
+        {
+          "condId": 96200031,
+          "des": 80608005,
+          "interValNum": 12,
+          "isNumCond": true,
+          "minNum": 0,
+          "numDuration": 1,
+          "typeEnum": "number"
+        }
+      ],
       "tagList": []
     },
     "10600667": {

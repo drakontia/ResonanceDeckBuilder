@@ -66,6 +66,23 @@ describe("Character 10001611 (Mary Ann)", () => {
     })
   })
 
+  it("registers the Cherished Misfortune hand-count priority option", () => {
+    const card = cards["10600666"]
+
+    expect(card.ExCondList).toEqual([])
+    expect(card.ExActList).toEqual([
+      {
+        condId: 96200031,
+        des: 80608005,
+        interValNum: 12,
+        isNumCond: true,
+        minNum: 0,
+        numDuration: 1,
+        typeEnum: "number",
+      },
+    ])
+  })
+
   it("registers resonance, awakening, and home-skill lists", () => {
     const character = characters["10001611"]
 
@@ -150,7 +167,7 @@ describe("Character 10001611 (Mary Ann)", () => {
     })
     expect(messages.skill["12305366"]).toMatchObject({
       description:
-        "リーダースキル条件：クールダウン35秒。コストを1Pt消費するごとに、クールダウン-1秒。自身のスキルカードを使用するたびに、クールダウン-5秒（リーダースキルを除く）",
+        "箱庭【ロストエンパイア】を展開する。持続時間：10秒",
       detailDescription:
         "箱庭【ロストエンパイア】を展開する。持続時間：10秒。持続期間中、味方全体が与える虚光/暗黒ダメージ+50%。2秒ごとに敵全体に1回ダメージを与えて【割き裂け】を発動させる",
     })
