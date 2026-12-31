@@ -126,4 +126,62 @@ describe("Character 10001611 (Mary Ann)", () => {
     expect(homeSkills["83900336"]).toMatchObject({ param: 20, homeSkillType: "RiseSpaceLimited" })
     expect(homeSkills["83900337"]).toMatchObject({ param: 0.05, homeSkillType: "AddSpecQty" })
   })
+
+  it("matches the full Issue 159 Japanese skill text", () => {
+    const messages = JSON.parse(
+      readFileSync(join(process.cwd(), "messages", "jp.json"), "utf8"),
+    ) as {
+      skill: Record<string, { description: string; detailDescription: string; leaderCardConditionDesc?: string }>
+      talent: Record<string, { desc: string }>
+      break: Record<string, { desc: string }>
+      home_skill: Record<string, { desc: string }>
+    }
+
+    expect(messages.skill["12305364"]).toMatchObject({
+      description: "うぐっ……！ひどいよぉ！ボクはお手伝いしてるだけなのにっ！",
+      detailDescription:
+        "メアリィ・アンの腹を思いっきり殴り、HPの15～25%に相当するダメージを与える。手札1枚につき、味方全体のHPを10%回復する。このカードが捨てられた場合、発動したと判定される",
+    })
+    expect(messages.skill["12305365"]).toMatchObject({
+      description:
+        "カードを2枚ドローし、敵1体をマークする。ドローしたカードのコストの合計値と同じ回数のダメージを対象に与え、同数の【書き換え】を付与する",
+      detailDescription:
+        "【書き換え】1スタックにつき、対象の防御力-1%。最大20スタックまで",
+    })
+    expect(messages.skill["12305366"]).toMatchObject({
+      description:
+        "リーダースキル条件：クールダウン35秒。コストを1Pt消費するごとに、クールダウン-1秒。自身のスキルカードを使用するたびに、クールダウン-5秒（リーダースキルを除く）",
+      detailDescription:
+        "箱庭【ロストエンパイア】を展開する。持続時間：10秒。持続期間中、味方全体が与える虚光/暗黒ダメージ+50%。2秒ごとに敵全体に1回ダメージを与えて【割き裂け】を発動させる",
+    })
+    expect(messages.talent["12824066"].desc).toBe(
+      "【手札廃棄】指示を使うと、自身のHPを50%回復する。自身が瀕死状態になると、自身のHPを100%回復し、味方全体のHPを10%回復する。5回まで",
+    )
+    expect(messages.talent["12824067"].desc).toBe(
+      "自身のHPが5%減少するたびに、【ソウルの矢】を1発放ち、HPが最も高い敵に1回虚光ダメージを与える",
+    )
+    expect(messages.talent["12824068"].desc).toBe("HP+35%")
+    expect(messages.talent["12824069"].desc).toBe(
+      "デッキが1巡するたびに、【とっておきの不幸】をデッキの一番上に置く。敵のウェーブが切り替わるたび、またはデッキが1巡するたびに、【手札廃棄】指示が即座に発動可能になる",
+    )
+    expect(messages.talent["12824070"].desc).toBe(
+      "自身は10%の確率で攻撃を【回避】する。【回避】成功時、【ソウルの矢】を1発放ち、同時に味方全体のHPを10%回復する",
+    )
+    expect(messages.break["12101579"].desc).toBe(
+      "【腹を殴る】を発動すると、味方全体の攻撃力+5%。最大60%まで",
+    )
+    expect(messages.break["12101580"].desc).toBe(
+      "自身の【回避】率+20%。【回避】成功時/【リーダースキル】発動時、【書き換え】のスタック数が最も多い敵に追加で1回暗黒ダメージを与える。対象の【書き換え】のスタック数が多いほど、ダメージが高くなる",
+    )
+    expect(messages.break["12101581"].desc).toBe("攻撃力+150。防御力+150。HP+15%")
+    expect(messages.break["12101582"].desc).toBe(
+      "【腹を殴る】を発動すると、カードを1枚ドローする。自身のスキルが1回命中するたびに、20%の確率で【弾け裂け】を発動させ、コスト+1Pt（【ソウルの矢】や覚醒2【リィフの指輪】なども含む）",
+    )
+    expect(messages.break["12101583"].desc).toBe(
+      "【ロストエンパイア】の持続時間中、【書き換え】1スタックにつき、対象が受けるダメージ+5%。同時に自身はすべての状態異常を無効化し、敵全体は新たなバフを獲得できなくなる",
+    )
+    expect(messages.home_skill["83900335"].desc).toBe("客運収益+3.0%")
+    expect(messages.home_skill["83900336"].desc).toBe("矯正センターの追加生産率+2.0%")
+    expect(messages.home_skill["83900337"].desc).toBe("客運収益+5.0%")
+  })
 })

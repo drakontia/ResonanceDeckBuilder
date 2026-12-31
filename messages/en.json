@@ -6587,9 +6587,9 @@
     "83900332": { "name": "Abyss Walker", "desc": "Dispatch Iron Alliance coin income +%s%%." },
     "83900333": { "name": "Weapon Trading", "desc": "Purchase limit for military trade goods +%s." },
     "83900334": { "name": "Abyss Walker+", "desc": "Dispatch Iron Alliance coin income +%s%%." },
-    "83900335": { "name": "Fairy Dance", "desc": "Passenger revenue +%s%%." },
-    "83900336": { "name": "Fairy's Prison", "desc": "Correction center bonus production +%s." },
-    "83900337": { "name": "Fairy Dance+", "desc": "Passenger revenue +%s%%." }
+    "83900335": { "name": "Fairy Dance", "desc": "Passenger revenue +3.0%." },
+    "83900336": { "name": "Fairy's Prison", "desc": "Correction center bonus production +2.0%." },
+    "83900337": { "name": "Fairy Dance+", "desc": "Passenger revenue +5.0%." }
   },
   "skill": {
     "12300001": {
