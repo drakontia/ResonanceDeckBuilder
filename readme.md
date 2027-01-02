@@ -91,14 +91,17 @@ Import deck codes copied in-game, edit them on the site, and export them back in
 
 ## 🧪 E2Eテスト
 
-Playwrightでブラウザ上の主要フローをテストします。
+[e2e.com](https://e2e.com/) でブラウザ上の主要フローをテストします。Node.js 24.8以降が必要です。WindowsではWSL内で実行してください。
 
 ```bash
-pnpm exec playwright install chromium
+pnpm install --frozen-lockfile
+pnpm exec e2e-web install chromium
 pnpm test:e2e
 ```
 
-失敗時のスクリーンショット、動画、トレースは `test-results/` と `playwright-report/` に保存されます。
+Linuxでブラウザのシステムライブラリが不足する場合は、インストール時に `--with-deps` を指定してください。テストにはAIモデルやAPIキーは不要です。
+
+失敗時のスクリーンショット、動画、トレース、JUnitレポートは `.e2e/` に保存されます。
 
 ---
 
