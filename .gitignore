@@ -30,4 +30,5 @@ next-env.d.ts
 /coverage
 /test-results
 /playwright-report
+/.e2e/
 package-lock.json
